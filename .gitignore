@@ -1,0 +1,8 @@
+.DS_Store
+scripts/
+*.zip
+*.csv
+index.html
+css/
+js/
+AI_USAGE.md
